@@ -6,8 +6,8 @@ Forwarded: Philip Lyons <vorzox@gmail.com>
 Last-Update: 2023-02-01
 Index: git/Makefile.am
 ===================================================================
---- git.orig/Makefile.am	2023-02-12 16:15:27.164108583 +0100
-+++ git/Makefile.am	2023-02-12 16:15:27.160108568 +0100
+--- git.orig/Makefile.am	2026-12-26 15:26:51.562460724 +0100
++++ git/Makefile.am	2026-12-26 15:26:51.558460721 +0100
 @@ -24,7 +24,7 @@
  # Modules & Documentation
  #
@@ -19,8 +19,8 @@ Index: git/Makefile.am
  EXTRAS    = extra/*
 Index: git/Makefile.in
 ===================================================================
---- git.orig/Makefile.in	2023-02-12 16:15:27.164108583 +0100
-+++ git/Makefile.in	2023-02-12 16:15:27.160108568 +0100
+--- git.orig/Makefile.in	2026-12-26 15:26:51.562460724 +0100
++++ git/Makefile.in	2026-12-26 15:26:51.558460721 +0100
 @@ -286,7 +286,7 @@
  #
  # Modules & Documentation

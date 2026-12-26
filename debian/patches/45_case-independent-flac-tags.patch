@@ -6,8 +6,8 @@ Last-Updated: 2011-06-20
 
 Index: git/pacpl.in
 ===================================================================
---- git.orig/pacpl.in	2023-02-12 16:15:23.852096187 +0100
-+++ git/pacpl.in	2023-02-12 16:15:23.852096187 +0100
+--- git.orig/pacpl.in	2026-12-26 15:26:43.846456153 +0100
++++ git/pacpl.in	2026-12-26 15:26:43.842456151 +0100
 @@ -2996,13 +2996,41 @@
                                         my $flac_file = Audio::FLAC::Header->new($in_file);
                                         my $flac_tag = $flac_file->tags();
