@@ -1,3 +1,9 @@
+pacpl (6.1.3-1ubuntu0~ppa4) trixie; urgency=medium
+
+  * Remove patch which fails to apply due to newlines
+
+ -- Dominik Stadler (Ubuntu key) <dominik.stadler@gmx.at>  Thu, 31 Dec 2026 15:04:42 +0100
+
 pacpl (6.1.3-1ubuntu0~ppa3) trixie; urgency=medium
 
   * Try to refresh patches and convert files to unix newlines
