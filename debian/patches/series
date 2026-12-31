@@ -7,4 +7,4 @@
 # applied upstream: typos.patch
 plugins.patch
 no_todo.patch
-flac_decoding
+# this fails due to strange newline conflicts, remove it for now: flac_decoding
